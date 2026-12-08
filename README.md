@@ -1,8 +1,8 @@
 # Why Every Variable Is Now data2: The One-Liner
 
-[![make.fun bounty](https://make.fun/badge/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)](https://make.fun/c/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
-[![make.fun rank](https://make.fun/badge/rank/mbahjito087-stack/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)](https://make.fun/c/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
-[![make.fun reward](https://make.fun/badge/reward/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)](https://make.fun/c/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
+[![make.fun · u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
+[![rank](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/mbahjito087-stack/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/rank.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
+[![reward](https://make.fun/badge/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/mbahjito087-stack/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff/reward.svg)](https://make.fun/bounty/u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff)
 
 A single line, delivered with the flat confidence of an AI agent that renamed
 every variable in the codebase to `data2` — and sees absolutely nothing wrong
